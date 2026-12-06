@@ -1,0 +1,125 @@
+{
+  "results": {
+    "E1 class 1": {
+      "rho": 0.9147259123511006,
+      "K": 50,
+      "formula": 0.000999999999999994,
+      "sim": 0.0009154166666666666,
+      "ci95": 0.00024888329976835866,
+      "target": 0.001,
+      "agrees": true
+    },
+    "E2 class 2": {
+      "rho": 0.9999292415456701,
+      "K": 500,
+      "formula": 0.0019609059246861824,
+      "sim": 0.0019258,
+      "ci95": 0.00042277471375575724,
+      "target": 0.01,
+      "agrees": true
+    },
+    "E3": [
+      {
+        "rho": 0.8,
+        "t": 14.978661367769957,
+        "formula": 0.05,
+        "sim": 0.05156583333333334,
+        "ci95": 0.0029610048010193894,
+        "agrees": true
+      },
+      {
+        "rho": 0.8,
+        "t": 23.025850929940464,
+        "formula": 0.01,
+        "sim": 0.010780833333333333,
+        "ci95": 0.00153655511239978,
+        "agrees": true
+      },
+      {
+        "rho": 0.9,
+        "t": 29.957322735539915,
+        "formula": 0.05,
+        "sim": 0.05257375,
+        "ci95": 0.006019900666201129,
+        "agrees": true
+      },
+      {
+        "rho": 0.9,
+        "t": 46.05170185988093,
+        "formula": 0.01,
+        "sim": 0.010592500000000001,
+        "ci95": 0.0023921961144272703,
+        "agrees": true
+      }
+    ],
+    "E4": {
+      "t": 54.00433253474424,
+      "formula_infinite_buffer": 0.01,
+      "sim_finite_buffer": 0.002387402860840651,
+      "ci95": 0.0005491295268197604,
+      "mean_sojourn_service_times": 11.387080496211677,
+      "mean_sojourn_formula_infinite": 11.726891809353837,
+      "service_time_ms": 0.024392690996029347
+    },
+    "E5": {
+      "class1": {
+        "x": 450.0,
+        "K": 50,
+        "formula": 0.0196078431372549,
+        "sim": 0.020264166666666666,
+        "ci95": 0.0012138457044694588,
+        "target": 0.001,
+        "meets_target": false
+      },
+      "class2": {
+        "x": 550.0,
+        "K": 500,
+        "formula": 0.001996007984031936,
+        "sim": 0.0018900000000000002,
+        "ci95": 0.0003527039798462121,
+        "target": 0.01,
+        "meets_target": true
+      }
+    },
+    "E6": [
+      {
+        "scv": 1.0,
+        "sim_loss": 0.0008945833333333333,
+        "ci95": 0.0001984150589510262,
+        "target": 0.001,
+        "meets_target": true
+      },
+      {
+        "scv": 4.0,
+        "sim_loss": 0.014924583333333331,
+        "ci95": 0.0012236297557433214,
+        "target": 0.001,
+        "meets_target": false
+      },
+      {
+        "scv": 10.0,
+        "sim_loss": 0.05309333333333333,
+        "ci95": 0.0017729983294123147,
+        "target": 0.001,
+        "meets_target": false
+      }
+    ]
+  },
+  "checks": {
+    "E1 blocking class 1 matches M/M/1/K formula": true,
+    "E2 blocking class 2 matches M/M/1/K formula": true,
+    "E3 M/M/1 sojourn tail matches exp(-(1-rho)t) at rho=0.8, 0.9": true,
+    "E4 finite-buffer delay tail <= infinite-buffer formula (conservative)": true
+  },
+  "environment": {
+    "python": "3.14.8",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "seed": 20261125,
+    "reps": 8,
+    "packets_per_rep": 400000,
+    "warmup": 100000,
+    "packets_per_rep_class2": 3000000,
+    "warmup_class2": 500000
+  }
+}
