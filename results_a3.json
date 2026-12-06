@@ -1,0 +1,651 @@
+{
+  "base": {
+    "C": 1000.0,
+    "L1": 200.0,
+    "L2": 150.0,
+    "D1": 450.0,
+    "D2": 700.0,
+    "p1": 240.0,
+    "p2": 100.0,
+    "k1": 80.0,
+    "k2": 30.0
+  },
+  "scenarios": {
+    "S0": {
+      "change": {},
+      "x1": 450.0,
+      "x2": 550.0,
+      "z": 110500.0,
+      "dz": 0.0,
+      "binding": [
+        "cap",
+        "D1"
+      ],
+      "unique": true,
+      "utilization": 1.0,
+      "demand_served": 0.8695652173913043,
+      "primal_violation": 0.0,
+      "dual_value": 110500.0,
+      "duality_gap": 0.0,
+      "complementary_slackness": 0.0,
+      "greedy_abs_diff": 0.0,
+      "shadow_prices": {
+        "cap": 70.0,
+        "L1": 0.0,
+        "L2": 0.0,
+        "D1": 90.0,
+        "D2": 0.0
+      },
+      "min_sla": {
+        "x": [
+          200.0,
+          150.0
+        ],
+        "z": 42500.0,
+        "feasible": true,
+        "violation": 0.0,
+        "gap": 68000.0,
+        "gap_pct": 61.53846153846154
+      },
+      "proportional": {
+        "x": [
+          391.30434782608694,
+          608.695652173913
+        ],
+        "z": 105217.39130434782,
+        "feasible": true,
+        "violation": 0.0,
+        "gap": 5282.608695652176,
+        "gap_pct": 4.78064135353138
+      }
+    },
+    "S1": {
+      "change": {
+        "C": 800.0
+      },
+      "x1": 450.0,
+      "x2": 350.0,
+      "z": 96500.0,
+      "dz": -14000.0,
+      "binding": [
+        "cap",
+        "D1"
+      ],
+      "unique": true,
+      "utilization": 1.0,
+      "demand_served": 0.6956521739130435,
+      "primal_violation": 0.0,
+      "dual_value": 96500.0,
+      "duality_gap": 0.0,
+      "complementary_slackness": 0.0,
+      "greedy_abs_diff": 0.0,
+      "shadow_prices": {
+        "cap": 70.0,
+        "L1": 0.0,
+        "L2": 0.0,
+        "D1": 90.0,
+        "D2": 0.0
+      },
+      "min_sla": {
+        "x": [
+          200.0,
+          150.0
+        ],
+        "z": 42500.0,
+        "feasible": true,
+        "violation": 0.0,
+        "gap": 54000.0,
+        "gap_pct": 55.95854922279793
+      },
+      "proportional": {
+        "x": [
+          313.04347826086956,
+          486.95652173913044
+        ],
+        "z": 84173.91304347826,
+        "feasible": true,
+        "violation": 0.0,
+        "gap": 12326.086956521744,
+        "gap_pct": 12.77314710520388
+      }
+    },
+    "S2": {
+      "change": {
+        "C": 1200.0
+      },
+      "x1": 450.0,
+      "x2": 700.0,
+      "z": 121000.0,
+      "dz": 10500.0,
+      "binding": [
+        "D1",
+        "D2"
+      ],
+      "unique": true,
+      "utilization": 0.9583333333333334,
+      "demand_served": 1.0,
+      "primal_violation": 0.0,
+      "dual_value": 121000.0,
+      "duality_gap": 0.0,
+      "complementary_slackness": 0.0,
+      "greedy_abs_diff": 0.0,
+      "shadow_prices": {
+        "cap": 0.0,
+        "L1": 0.0,
+        "L2": 0.0,
+        "D1": 160.0,
+        "D2": 70.0
+      },
+      "min_sla": {
+        "x": [
+          200.0,
+          150.0
+        ],
+        "z": 42500.0,
+        "feasible": true,
+        "violation": 0.0,
+        "gap": 78500.0,
+        "gap_pct": 64.87603305785125
+      },
+      "proportional": {
+        "x": [
+          469.5652173913044,
+          730.4347826086956
+        ],
+        "z": 126260.8695652174,
+        "feasible": false,
+        "violation": 30.434782608695627,
+        "gap": null,
+        "gap_pct": null
+      }
+    },
+    "S3": {
+      "change": {
+        "L1": 300.0
+      },
+      "x1": 450.0,
+      "x2": 550.0,
+      "z": 110500.0,
+      "dz": 0.0,
+      "binding": [
+        "cap",
+        "D1"
+      ],
+      "unique": true,
+      "utilization": 1.0,
+      "demand_served": 0.8695652173913043,
+      "primal_violation": 0.0,
+      "dual_value": 110500.0,
+      "duality_gap": 0.0,
+      "complementary_slackness": 0.0,
+      "greedy_abs_diff": 0.0,
+      "shadow_prices": {
+        "cap": 70.0,
+        "L1": 0.0,
+        "L2": 0.0,
+        "D1": 90.0,
+        "D2": 0.0
+      },
+      "min_sla": {
+        "x": [
+          300.0,
+          150.0
+        ],
+        "z": 58500.0,
+        "feasible": true,
+        "violation": 0.0,
+        "gap": 52000.0,
+        "gap_pct": 47.05882352941177
+      },
+      "proportional": {
+        "x": [
+          391.30434782608694,
+          608.695652173913
+        ],
+        "z": 105217.39130434782,
+        "feasible": true,
+        "violation": 0.0,
+        "gap": 5282.608695652176,
+        "gap_pct": 4.78064135353138
+      }
+    },
+    "S4": {
+      "change": {
+        "L2": 600.0
+      },
+      "x1": 400.0,
+      "x2": 600.0,
+      "z": 106000.0,
+      "dz": -4500.0,
+      "binding": [
+        "cap",
+        "L2"
+      ],
+      "unique": true,
+      "utilization": 1.0,
+      "demand_served": 0.8695652173913043,
+      "primal_violation": 0.0,
+      "dual_value": 106000.0,
+      "duality_gap": 0.0,
+      "complementary_slackness": 0.0,
+      "greedy_abs_diff": 0.0,
+      "shadow_prices": {
+        "cap": 160.0,
+        "L1": 0.0,
+        "L2": 90.0,
+        "D1": 0.0,
+        "D2": 0.0
+      },
+      "min_sla": {
+        "x": [
+          200.0,
+          600.0
+        ],
+        "z": 74000.0,
+        "feasible": true,
+        "violation": 0.0,
+        "gap": 32000.0,
+        "gap_pct": 30.18867924528302
+      },
+      "proportional": {
+        "x": [
+          391.30434782608694,
+          608.695652173913
+        ],
+        "z": 105217.39130434782,
+        "feasible": true,
+        "violation": 0.0,
+        "gap": 782.6086956521758,
+        "gap_pct": 0.7383100902379017
+      }
+    },
+    "S5": {
+      "change": {
+        "D1": 600.0
+      },
+      "x1": 600.0,
+      "x2": 400.0,
+      "z": 124000.0,
+      "dz": 13500.0,
+      "binding": [
+        "cap",
+        "D1"
+      ],
+      "unique": true,
+      "utilization": 1.0,
+      "demand_served": 0.7692307692307693,
+      "primal_violation": 0.0,
+      "dual_value": 124000.0,
+      "duality_gap": 0.0,
+      "complementary_slackness": 0.0,
+      "greedy_abs_diff": 0.0,
+      "shadow_prices": {
+        "cap": 70.0,
+        "L1": 0.0,
+        "L2": 0.0,
+        "D1": 90.0,
+        "D2": 0.0
+      },
+      "min_sla": {
+        "x": [
+          200.0,
+          150.0
+        ],
+        "z": 42500.0,
+        "feasible": true,
+        "violation": 0.0,
+        "gap": 81500.0,
+        "gap_pct": 65.7258064516129
+      },
+      "proportional": {
+        "x": [
+          461.53846153846155,
+          538.4615384615385
+        ],
+        "z": 111538.46153846153,
+        "feasible": true,
+        "violation": 0.0,
+        "gap": 12461.538461538468,
+        "gap_pct": 10.049627791563282
+      }
+    },
+    "S6": {
+      "change": {
+        "k1": 170.0
+      },
+      "x1": 300.0,
+      "x2": 700.0,
+      "z": 70000.0,
+      "dz": -40500.0,
+      "binding": [
+        "cap",
+        "D2"
+      ],
+      "unique": false,
+      "utilization": 1.0,
+      "demand_served": 0.8695652173913043,
+      "primal_violation": 0.0,
+      "dual_value": 70000.0,
+      "duality_gap": 0.0,
+      "complementary_slackness": 0.0,
+      "greedy_abs_diff": 0.0,
+      "shadow_prices": {
+        "cap": 70.0,
+        "L1": 0.0,
+        "L2": 0.0,
+        "D1": 0.0,
+        "D2": 0.0
+      },
+      "min_sla": {
+        "x": [
+          200.0,
+          150.0
+        ],
+        "z": 24500.0,
+        "feasible": true,
+        "violation": 0.0,
+        "gap": 45500.0,
+        "gap_pct": 65.0
+      },
+      "proportional": {
+        "x": [
+          391.30434782608694,
+          608.695652173913
+        ],
+        "z": 70000.0,
+        "feasible": true,
+        "violation": 0.0,
+        "gap": 0.0,
+        "gap_pct": 0.0
+      }
+    },
+    "S7": {
+      "change": {
+        "k1": 180.0
+      },
+      "x1": 300.0,
+      "x2": 700.0,
+      "z": 67000.0,
+      "dz": -43500.0,
+      "binding": [
+        "cap",
+        "D2"
+      ],
+      "unique": true,
+      "utilization": 1.0,
+      "demand_served": 0.8695652173913043,
+      "primal_violation": 0.0,
+      "dual_value": 67000.0,
+      "duality_gap": 0.0,
+      "complementary_slackness": 0.0,
+      "greedy_abs_diff": 0.0,
+      "shadow_prices": {
+        "cap": 60.0,
+        "L1": 0.0,
+        "L2": 0.0,
+        "D1": 0.0,
+        "D2": 10.0
+      },
+      "min_sla": {
+        "x": [
+          200.0,
+          150.0
+        ],
+        "z": 22500.0,
+        "feasible": true,
+        "violation": 0.0,
+        "gap": 44500.0,
+        "gap_pct": 66.41791044776119
+      },
+      "proportional": {
+        "x": [
+          391.30434782608694,
+          608.695652173913
+        ],
+        "z": 66086.95652173914,
+        "feasible": true,
+        "violation": 0.0,
+        "gap": 913.0434782608645,
+        "gap_pct": 1.3627514600908426
+      }
+    }
+  },
+  "solver_configs": {
+    "S0": {
+      "highs-ds": {
+        "z": 110500.0,
+        "x": [
+          450.0,
+          550.0
+        ],
+        "nit": 2,
+        "ms": 0.3396250001515
+      },
+      "highs-ipm": {
+        "z": 110500.0,
+        "x": [
+          450.0,
+          550.0
+        ],
+        "nit": 4,
+        "ms": 0.39039549983499455
+      },
+      "abs_diff_z": 0.0
+    },
+    "S1": {
+      "highs-ds": {
+        "z": 96500.0,
+        "x": [
+          450.0,
+          350.0
+        ],
+        "nit": 2,
+        "ms": 0.35531250000531145
+      },
+      "highs-ipm": {
+        "z": 96500.0,
+        "x": [
+          450.0,
+          350.0
+        ],
+        "nit": 4,
+        "ms": 0.4095000001598237
+      },
+      "abs_diff_z": 0.0
+    },
+    "S2": {
+      "highs-ds": {
+        "z": 121000.0,
+        "x": [
+          450.0,
+          700.0
+        ],
+        "nit": 3,
+        "ms": 0.34120800000891904
+      },
+      "highs-ipm": {
+        "z": 121000.0,
+        "x": [
+          450.0,
+          700.0
+        ],
+        "nit": 6,
+        "ms": 0.4080415001226356
+      },
+      "abs_diff_z": 0.0
+    },
+    "S3": {
+      "highs-ds": {
+        "z": 110500.0,
+        "x": [
+          450.0,
+          550.0
+        ],
+        "nit": 2,
+        "ms": 0.33927050003512704
+      },
+      "highs-ipm": {
+        "z": 110500.0,
+        "x": [
+          450.0,
+          550.0
+        ],
+        "nit": 4,
+        "ms": 0.3919995001524512
+      },
+      "abs_diff_z": 0.0
+    },
+    "S4": {
+      "highs-ds": {
+        "z": 106000.0,
+        "x": [
+          400.0,
+          600.0
+        ],
+        "nit": 2,
+        "ms": 0.34700000014709076
+      },
+      "highs-ipm": {
+        "z": 106000.0,
+        "x": [
+          400.0,
+          600.0
+        ],
+        "nit": 4,
+        "ms": 0.3875835000144434
+      },
+      "abs_diff_z": 0.0
+    },
+    "S5": {
+      "highs-ds": {
+        "z": 124000.0,
+        "x": [
+          600.0,
+          400.0
+        ],
+        "nit": 2,
+        "ms": 0.3420624998398125
+      },
+      "highs-ipm": {
+        "z": 124000.0,
+        "x": [
+          600.0,
+          400.0
+        ],
+        "nit": 4,
+        "ms": 0.398541999857116
+      },
+      "abs_diff_z": 0.0
+    },
+    "S6": {
+      "highs-ds": {
+        "z": 70000.0,
+        "x": [
+          300.0,
+          700.0
+        ],
+        "nit": 3,
+        "ms": 0.3466460000254301
+      },
+      "highs-ipm": {
+        "z": 70000.0,
+        "x": [
+          450.0,
+          550.0
+        ],
+        "nit": 4,
+        "ms": 0.4011875000742293
+      },
+      "abs_diff_z": 0.0
+    },
+    "S7": {
+      "highs-ds": {
+        "z": 67000.0,
+        "x": [
+          300.0,
+          700.0
+        ],
+        "nit": 3,
+        "ms": 0.3557710001587111
+      },
+      "highs-ipm": {
+        "z": 67000.0,
+        "x": [
+          300.0,
+          700.0
+        ],
+        "nit": 5,
+        "ms": 0.38968749981904693
+      },
+      "abs_diff_z": 0.0
+    }
+  },
+  "shadow_price_ranges": {
+    "C": [
+      600.0,
+      1150.0
+    ],
+    "D1": [
+      300.0,
+      850.0
+    ],
+    "c1_min": 70.0
+  },
+  "proportional_infeasible_C_segments": [
+    [
+      350.0,
+      510.0
+    ],
+    [
+      1155.0,
+      1300.0
+    ]
+  ],
+  "headroom_rho": {
+    "1.00": {
+      "Ceff": 1000.0,
+      "x": [
+        450.0,
+        550.0
+      ],
+      "z": 110500.0,
+      "dz": 0.0
+    },
+    "0.95": {
+      "Ceff": 950.0,
+      "x": [
+        450.0,
+        500.0
+      ],
+      "z": 107000.0,
+      "dz": -3500.0
+    },
+    "0.90": {
+      "Ceff": 900.0,
+      "x": [
+        450.0,
+        450.0
+      ],
+      "z": 103500.0,
+      "dz": -7000.0
+    },
+    "0.80": {
+      "Ceff": 800.0,
+      "x": [
+        450.0,
+        350.0
+      ],
+      "z": 96500.0,
+      "dz": -14000.0
+    }
+  },
+  "environment": {
+    "python": "3.14.8",
+    "scipy": "1.18.1",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "solver": "HiGHS via scipy.optimize.linprog",
+    "timing_reps": 100
+  }
+}
