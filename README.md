@@ -66,7 +66,7 @@ T14 closed-form shadow prices; T15 decision flip at c1* = c2/rho1; T16 stricter-
 ## Not verified / limits
 
 - The simulation cannot resolve the class-2 delay tail at rho2 = 0.99993; formula (1) is validated at rho = 0.8 and 0.9 only.
-- Model 2 partitions capacity per class and gives up statistical multiplexing between classes.
+- Model 2 partitions capacity per class.
 - Versions below are from this Linux session; your original Model 1 run used Python 3.14.8 / NumPy 2.5.5. Rerun on your machine before reporting versions.
 
 ## Versions of this session
